@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
 }
 
 android {
@@ -63,27 +63,27 @@ android {
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.kotlinx.coroutines.android)
 
-    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.9.1")
-    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1")
-    implementation("androidx.appcompat:appcompat:1.7.1")
-    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    implementation(libs.lifecycle.runtime.ktx)
+    implementation(libs.lifecycle.viewmodel.ktx)
+    implementation(libs.appcompat)
+    implementation(libs.swiperefreshlayout)
 
     // need to add this manually to avoid build issues, not actually using it
-    implementation("com.google.guava:guava:33.4.8-android")
-    implementation("com.google.android.gms:play-services-base:18.7.2")
-    implementation("com.google.android.gms:play-services-auth:21.4.0")
+    implementation(libs.guava)
+    implementation(libs.play.services.base)
+    implementation(libs.play.services.auth)
 
-    implementation("com.google.android.material:material:1.13.0")
+    implementation(libs.material)
 
-    implementation("com.squareup.moshi:moshi-kotlin:1.15.2")
-    implementation("com.squareup.moshi:moshi-adapters:1.15.2")
+    implementation(libs.moshi.kotlin)
+    implementation(libs.moshi.adapters)
 
-    implementation("com.commit451.adapterlayout:adapterlayout:2.0.0")
-    implementation("com.commit451:aloy:1.2.1")
-    implementation("com.commit451.driveappfolderviewer:driveappfolderviewer:6.0.0")
+    implementation(libs.adapterlayout)
+    implementation(libs.aloy)
+    implementation(libs.driveappfolderviewer)
 
     implementation(project(":veyron"))
 }

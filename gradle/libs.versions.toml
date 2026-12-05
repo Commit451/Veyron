@@ -1,0 +1,52 @@
+[versions]
+agp = "9.1.0"
+vanniktech = "0.30.0"
+appcompat = "1.7.1"
+lifecycle-runtime-ktx = "2.9.1"
+lifecycle-viewmodel-ktx = "2.9.1"
+swiperefreshlayout = "1.1.0"
+aloy = "1.2.1"
+okyo = "3.0.7"
+adapterlayout = "2.0.0"
+driveappfolderviewer = "6.0.0"
+play-services-auth = "21.4.0"
+play-services-base = "18.7.2"
+material = "1.13.0"
+google-api-client-android = "2.8.0"
+google-api-services-drive = "v3-rev20250511-2.0.0"
+guava = "33.4.8-android"
+google-http-client-gson = "1.47.0"
+moshi = "1.15.2"
+moshi-adapters = "1.15.2"
+moshi-kotlin = "1.15.2"
+junit = "4.13.2"
+kotlinx-coroutines-android = "1.10.2"
+kotlinx-coroutines-core = "1.10.2"
+
+[libraries]
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle-runtime-ktx" }
+lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle-viewmodel-ktx" }
+swiperefreshlayout = { module = "androidx.swiperefreshlayout:swiperefreshlayout", version.ref = "swiperefreshlayout" }
+aloy = { module = "com.commit451:aloy", version.ref = "aloy" }
+okyo = { module = "com.commit451:okyo", version.ref = "okyo" }
+adapterlayout = { module = "com.commit451.adapterlayout:adapterlayout", version.ref = "adapterlayout" }
+driveappfolderviewer = { module = "com.commit451.driveappfolderviewer:driveappfolderviewer", version.ref = "driveappfolderviewer" }
+play-services-auth = { module = "com.google.android.gms:play-services-auth", version.ref = "play-services-auth" }
+play-services-base = { module = "com.google.android.gms:play-services-base", version.ref = "play-services-base" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+google-api-client-android = { module = "com.google.api-client:google-api-client-android", version.ref = "google-api-client-android" }
+google-api-services-drive = { module = "com.google.apis:google-api-services-drive", version.ref = "google-api-services-drive" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+google-http-client-gson = { module = "com.google.http-client:google-http-client-gson", version.ref = "google-http-client-gson" }
+moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
+moshi-adapters = { module = "com.squareup.moshi:moshi-adapters", version.ref = "moshi-adapters" }
+moshi-kotlin = { module = "com.squareup.moshi:moshi-kotlin", version.ref = "moshi-kotlin" }
+junit = { module = "junit:junit", version.ref = "junit" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines-android" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines-core" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
