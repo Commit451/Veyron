@@ -1,5 +1,6 @@
 [versions]
-agp = "9.1.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
 vanniktech = "0.30.0"
 appcompat = "1.7.1"
 lifecycle-runtime-ktx = "2.9.1"
@@ -49,4 +50,5 @@ kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-c
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
